@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3994782532021713297
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.2103636
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.18211932
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -10.153585
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8803966
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.47423813
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_AutoUVMaxAngle
+      value: 53
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: eea1bc1c77f57314ab842f262125f81a, type: 2}
+    - target: {fileID: 919132149155446097, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_Name
+      value: MenaHierro
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_TagString
+      value: Hierro
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8319686346584611738}
+  m_SourcePrefab: {fileID: 100100000, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+--- !u!1 &4301281094757237952 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 79cefd65fe7c70b488326a24588bc195, type: 3}
+  m_PrefabInstance: {fileID: 3994782532021713297}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8319686346584611738
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4301281094757237952}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e5030784f508fd4c86d9b23abdd59c1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tamano: {x: 1, y: 1}
+  enConstruccion: 0
+  tiempoConstruccion: 0
+  costeConstruccion: {fileID: 0}
+  vida: 0
+  ataca: 0
+  "da\xF1o": 0
+  diasConstruccionRestantes: 0
+  diasParaConstruir: 3
+  trabajadoresMaximos: 0
+  trabajadores: 0
+  nivel: 0
+  tilesOcupados: []
+  inventario: {fileID: 0}
